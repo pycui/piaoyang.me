@@ -1,0 +1,100 @@
+UNDOCUMENTED BOLIDES & BRIGHT METEORS IN ARCHIVAL ISS PHOTOGRAPHY (2015–2019)
+================================================================================
+Author  : Piaoyang Cui
+Archive : NASA Gateway to Astronaut Photography of Earth (eol.jsc.nasa.gov)
+Summary : Three previously undocumented optical meteor/bolide captures identified
+          by temporal-difference linear-streak screening of archival nighttime
+          ISS time-lapse sequences, verified on full-resolution Nikon D4/D5 JPEGs.
+
+--------------------------------------------------------------------------------
+1. EVENT METADATA & TEMPORAL VERIFICATION TRIPLETS
+--------------------------------------------------------------------------------
+
+Event #1 (Lead Discovery): ISS044-E-47992 — Perseid Peak-Night Bolide (Congo/Cameroon)
+  NASA EOL Page    : https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS044&roll=E&frame=47992
+  Sequence         : milkyway_iss_20150812 (ISS044-E-47793..48187, 392 frames)
+  Camera / Lens    : Nikon D4 (S/N 2071131), 28 mm f/1.4, 1.6 s, ISO 12,800, 4928 x 3280 px
+  Triplet (UTC)    : ISS044-E-47991  2015-08-12 23:20:00.00  (t - 3.6 s)  Absent
+                     ISS044-E-47992  2015-08-12 23:20:03.60  (t = 0.0 s)  Bolide (23:20:03.60–05.20 UTC)
+                     ISS044-E-47993  2015-08-12 23:20:07.30  (t + 3.7 s)  Absent
+  ISS Nadir / Alt  : 6.6 deg N, 24.2 deg E  |  402 km (217 nmi)  |  Sun El -65 deg, Az 31 deg
+  Est. Footprint   : ~1.6 deg N, 16.4 deg E (Sangha rainforest, N. Rep. of Congo / SE Cameroon)
+  Viewing Geometry : Dip -20.8 deg (below -17.4 deg 92 km airglow tangent); slant range ~1,050–1,115 km (adopted 1,070 km)
+  Streak Pixels    : Start (3333.7, 1708.0) -> End (3069.4, 1678.3); visible length 259 px (3.9 deg)
+  Astrometry       : 3-anchor plate solution (Antares, Saturn, Alpha Centauri; RMS 0.28 deg / 18.5 px)
+                     Aligns within 2.85 deg of 109P/Swift-Tuttle Perseids radiant (v ≈ 59 km/s), moving away from radiant
+  Spectroscopy     : 127 px pure O I 557.7 nm green wake (G/R = 4.19, G/B = 85.8; linearized e-fold ~30 px -> tau ≈ 0.48 s)
+                     -> sharp transition -> 72 px (1.08 deg, ~1.14 s at 59 km/s) white-magenta terminal flare (N2 / continuum)
+  Prior Status     : NASA EOL caption: none; absent from NASA CNEOS, AMS/IMO; pre-GOES-GLM (2015)
+
+Event #2: ISS059-E-60253 — Double-Fragmentation Bolide (Central Equatorial Pacific)
+  NASA EOL Page    : https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS059&roll=E&frame=60253
+  Sequence         : Earth Glow and Stars (ISS059-E-60045..60664, 620 frames)
+  Camera / Lens    : Nikon D5, 28 mm f/1.4, 1.0 s, ISO 3,200, 5568 x 3712 px
+  Triplet (UTC)    : ISS059-E-60252  2019-05-10 07:14:01.90  (t - 2.2 s)  Absent
+                     ISS059-E-60253  2019-05-10 07:14:04.10  (t = 0.0 s)  Bolide (07:14:04.10–05.10 UTC)
+                     ISS059-E-60254  2019-05-10 07:14:07.03  (t + 2.9 s)  Absent
+  Est. Footprint   : ~5.1 deg N, 142.8 deg W (Central Equatorial Pacific; SpaceX CRS-17 Dragon in foreground)
+  Viewing Geometry : Dip -35.0 deg; slant range ~598 km; Sun El -50.0 deg -> Earth umbra ceiling 3,546 km
+  Streak Pixels    : Top (1927.6, 3003.4) -> Bottom (1890.4, 3140.4); length 142 px (1.87 deg, ~19.6 km projected, v_perp >= 20 km/s)
+  Morphology       : Two-peak fragmentation light curve: Flare #1 (s = 56–64 px, blue-violet burst, B = +196 DN)
+                     -> mid-trail dimming (s = 104 px) -> Terminal flare #2 (s = 136 px, R/G/B ≈ +184/+186/+182 DN)
+  GOES-17 GLM      : 0 lightning groups in 30 x 35 deg box (10 S–20 N, 160 W–125 W) over 07:13:00–07:14:20 UTC
+  Prior Status     : Inside NASA's 199.1 h May 4–12, 2019 GLM bolide-portal outage (+63.5 h); absent from CNEOS, AMS/IMO, & web index
+
+Event #3: ISS060-E-22378 — Steep Midnight Bright Meteor / Borderline Fireball (Coral Sea)
+  NASA EOL Page    : https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS060&roll=E&frame=22378
+  Sequence         : The Milky Way (ISS060-E-22351..22575, 225 frames)
+  Camera / Lens    : Nikon D5, 28 mm f/1.4, 1.0 s, ISO 32,000, 5568 x 3712 px
+  Triplet (UTC)    : ISS060-E-22377  2019-08-04 14:11:04.70  (t - 2.2 s)  Absent
+                     ISS060-E-22378  2019-08-04 14:11:06.90  (t = 0.0 s)  Bright meteor (14:11:06.90–07.90 UTC)
+                     ISS060-E-22379  2019-08-04 14:11:10.03  (t + 3.1 s)  Absent
+  Est. Footprint   : ~15 deg S, 155 deg E (Coral Sea, north of Australia / New Zealand)
+  Viewing Geometry : Dip -23.8 deg; slant range ~942 km; Sun El -83.5 deg -> Earth umbra ceiling 50,081 km (> GEO)
+  Streak Pixels    : Centered near (3148, 3522); length 122–141 px (1.6–1.9 deg, ~27–31 km projected, v_perp >= 27–31 km/s)
+  Morphology       : Steep 61.5 deg plunge below 92 km green airglow limb; ~8x longer & nearly perpendicular to ground-light smear;
+                     three ablation pulses (s = 40, 80, 110 px)
+  Prior Status     : Outside GOES GLM FOV; absent from CNEOS, AMS/IMO, NASA video description, & web index
+
+--------------------------------------------------------------------------------
+2. PHOTOMETRIC ZERO-POINT CALIBRATION (ISS044-E-47992, NIKON D4, 1.6 s, ISO 12,800)
+--------------------------------------------------------------------------------
+Unsaturated field-star PSF width (N = 315 stars, 28 mm f/1.4): sigma = 1.03 px (FWHM = 2.43 px)
+
+Method A — Unsaturated radial wing-fit on 8 Scorpius/Ophiuchus catalog stars (V = 3.41–4.79):
+  Star          V_mag    F_wingfit (lin-px)    ZP (mag)
+  eta Lup        3.41          876.4             10.77
+  rho Sco        3.88          385.6             10.35
+  omega1 Sco     3.96           27.3              7.55
+  nu Sco         4.00          107.4              9.08
+  chi Oph        4.43           34.3              8.27
+  o Sco          4.55           94.0              9.48
+  rho Oph        4.63           28.4              8.26
+  22 Sco         4.79           14.6              7.70
+  -------------------------------------------------------
+  Median ZP (Method A) : 8.67 mag   -> F_V0 = 2,946 lin-px
+
+Method B — First-principles Nikon D4 radiometry (20 mm pupil, QE/transmission, ISO 12,800 full-well):
+  Theoretical ZP (Method B) : 8.83 mag -> F_V0 = 3,400 lin-px  (0.16 mag brighter; ~10–15% ISS window loss)
+
+Adopted Zero Point (geometric mean): ZP = 8.75 mag -> F_V0(D4, 1.6 s, ISO 12,800) = 3,165 lin-px
+Scaled to Nikon D5 frames by (ISO / 12,800) * (t_exp / 1.6 s) * (5568*3712 / 4928*3280 = 1.277x):
+  ISS059-E-60253 (D5, 1.0 s, ISO  3,200): F_V0 =   632 lin-px
+  ISS060-E-22378 (D5, 1.0 s, ISO 32,000): F_V0 = 6,324 lin-px
+
+--------------------------------------------------------------------------------
+3. CALIBRATED PHYSICAL ESTIMATES (P_0 = 1,500 W FOR M_v = 0 AT 100 km)
+--------------------------------------------------------------------------------
+Event             flux_lin  sat_px  E_rad_raw    E_rad_est   M_v(mean/pk)  Yield (best / range)            Mass (best / range)   Diameter (best / range)
+ISS044-E-47992     697.6       8    6.06e4 J     7.27e4 J    -4.0 / -4.9   0.50 kg TNT (0.24–1.6 kg TNT)   1.2 g  (0.5–4 g)      1.5 cm (1.0–2.5 cm)
+ISS059-E-60253     656.0      63    5.56e4 J     1.00e5 J    -4.8 / -5.7   1.20 kg TNT (0.33–4.3 kg TNT)*  8.0 g  (1.4–58 g)     1.9 cm (1.0–4.2 cm)
+ISS060-E-22378     539.4      30    1.14e4 J     1.59e4 J    -2.7 / -3.5   0.14 kg TNT (0.05–0.45 kg TNT)  0.6–1 g (0.1–3 g)     0.9–1.0 cm (0.5–2.0 cm)
+
+Assumed physical parameter ranges:
+  #1 ISS044-E-47992 (Perseid)   : v = 57–61 km/s, rho = 0.5–1.0 g/cm^3, tau = 2–6%
+  #2 ISS059-E-60253 (Sporadic)  : v = 25–45 km/s, rho = 1.5–3.0 g/cm^3, tau = 1–4%
+  #3 ISS060-E-22378 (Sporadic)  : v = 35–60 km/s, rho = 0.8–2.0 g/cm^3, tau = 1.5–5%
+
+*Note on #2 saturation upper bound: With 63 clipped pixels across two fragmentation flares, if the brief
+ flare peaks significantly exceeded JPEG saturation (DN = 255), kinetic yield could plausibly reach
+ ~5–10 kg TNT (~3–5 cm, peak M_v ≈ -6.5 to -7), still well below GOES-17 GLM's ~M_v -12 to -15 trigger floor.
