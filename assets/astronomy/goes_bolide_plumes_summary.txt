@@ -1,0 +1,74 @@
+STRATOSPHERIC BOLIDE PLUMES RECOVERED IN GOES ABI 1.37 UM & HIMAWARI-8 IMAGERY (2018-2025)
+==========================================================================================
+
+Public AWS Open Data Buckets:
+  - NOAA GOES-16 / GOES-17 / GOES-18 ABI L1b : s3://noaa-goes16, s3://noaa-goes17, s3://noaa-goes18
+  - JMA Himawari-8 AHI L1b (HSD)             : s3://noaa-himawari8
+  - NASA CNEOS Fireball Database             : https://cneos.jpl.nasa.gov/fireballs/
+  - NASA GOES GLM Bolide Portal              : https://neo-bolide.ndc.nasa.gov/
+
+------------------------------------------------------------------------------------------
+Event #1: 2021-07-05 03:46:22 UTC | North Pacific (44.3 N, 164.2 W)
+------------------------------------------------------------------------------------------
+CNEOS     : 1.8 kt | peak alt 43.4 km | v = 15.7 km/s (W, ~14.3 deg entry)
+Size Est. : ~3.3-3.9 m (~61 metric tons; porous carbonaceous to stony, 2,000-3,300 kg/m^3)
+GLM-17    : record 60ecdecf7c25034d707f3534 (777.4 nm flash 03:46:20.6-03:46:25.0 UTC; peak 03:46:23.58 UTC)
+Stereo    : GOES-17 (137.2 W, C04) + Himawari-8 (140.7 E, B03 500 m), 82.1 deg baseline
+            03:50 UTC triangulation: 44.27 N, 164.32 W, alt 42.76 km (0.25 km 3D ray miss)
+            Plume drift (03:51-04:11 UTC): 27.6 +/- 0.8 m/s (99 km/h) WNW
+Transient : 03:46 UTC GOES-17 RadC Swath 1 (s03:46:17.7 UTC, W->E)
+            +2.20 W/(m^2 sr um) C04 & +19.2 C03 at dx=+18.5 (~52 km E, ~58 km alt, t ~ -3.8 s)
+            DQF = 0; sole >1.5 spike in 720,000 km^2; absent at -5m, +5m, and +24h
+Files     : OR_ABI-L1b-RadC-M6C04_G17_s20211860341177_e20211860343550_c20211860343581.nc
+            OR_ABI-L1b-RadC-M6C04_G17_s20211860346177_e20211860348550_c20211860348581.nc
+            OR_ABI-L1b-RadC-M6C03_G17_s20211860346177_e20211860348550_c20211860348580.nc
+            OR_ABI-L1b-RadC-M6C04_G17_s20211860351177_e20211860353550_c20211860353568.nc
+            OR_ABI-L1b-RadC-M6C04_G17_s20211860356177_e20211860358550_c20211860358575.nc
+            OR_ABI-L1b-RadC-M6C04_G17_s20211860401177_e20211860403550_c20211860403567.nc
+            OR_ABI-L1b-RadC-M6C04_G17_s20211860411177_e20211860413550_c20211860413579.nc
+            HS_H08_20210705_0340_B03_FLDK_R05_S0210.DAT.bz2
+            HS_H08_20210705_0350_B03_FLDK_R05_S0210.DAT.bz2
+            HS_H08_20210705_0400_B03_FLDK_R05_S0210.DAT.bz2
+
+------------------------------------------------------------------------------------------
+Event #2: 2023-08-05 19:54:49 UTC | NE Pacific (19.9 N, 131.7 W)
+------------------------------------------------------------------------------------------
+CNEOS     : 3.8 kt | peak alt 44.0 km | v = 21.8 km/s
+GLM       : record 64dbf527c417dd067aaa23ab (GLM-16, GLM-18)
+Stereo    : GOES-18 (RadC C04, +1.27, 42 sigma) + GOES-16 (RadF C04, 75.2 W), 62 deg baseline
+            Triangulated alt 40.59 km (0.34 km ray miss); drift 60.4 m/s W (59.4-61.3 m/s)
+Files     : OR_ABI-L1b-RadC-M6C04_G18_s20232171951170_e20232171953543_c20232171953576.nc
+            OR_ABI-L1b-RadC-M6C04_G18_s20232171956170_e20232171958543_c20232171958570.nc
+            OR_ABI-L1b-RadC-M6C04_G18_s20232172001170_e20232172003543_c20232172003573.nc
+            OR_ABI-L1b-RadC-M6C04_G18_s20232172006170_e20232172008543_c20232172008571.nc
+            OR_ABI-L1b-RadF-M6C04_G16_s20232171950202_e20232171959510_c20232171959536.nc
+            OR_ABI-L1b-RadF-M6C04_G16_s20232172000202_e20232172009510_c20232172009530.nc
+
+------------------------------------------------------------------------------------------
+Event #3: 2025-03-27 16:05:23 UTC | Eastern Pacific (14.3 N, 111.5 W)
+------------------------------------------------------------------------------------------
+CNEOS     : 2.4 kt | peak alt 38.1 km | v = 21.3 km/s
+GLM       : record 67e6cebb82bd0b3dc9464c4d (GLM-16, GLM-18)
+Stereo    : GOES-16 (75.2 W, +0.85, 8.1 sigma, W shift) + GOES-18 (137.0 W, +0.64, 6.1 sigma, E shift)
+            16:10 UTC alt 33.35 km (0.22 km miss) -> 16:20 UTC alt 34.18 km (+0.83 km rise, 0.39 km miss)
+            Plume drift: 11.1 m/s WNW
+Files     : OR_ABI-L1b-RadF-M6C04_G16_s20250861600208_e20250861609516_c20250861609533.nc
+            OR_ABI-L1b-RadF-M6C04_G16_s20250861610208_e20250861619516_c20250861619534.nc
+            OR_ABI-L1b-RadF-M6C04_G16_s20250861620208_e20250861629516_c20250861629533.nc
+            OR_ABI-L1b-RadF-M6C04_G18_s20250861600219_e20250861609528_c20250861609571.nc
+            OR_ABI-L1b-RadF-M6C04_G18_s20250861610219_e20250861619527_c20250861619556.nc
+            OR_ABI-L1b-RadF-M6C04_G18_s20250861620219_e20250861629528_c20250861629556.nc
+
+------------------------------------------------------------------------------------------
+Event #4: 2018-11-20 17:30:27 UTC | Western Sahara / Morocco (25.3 N, 6.7 W)
+------------------------------------------------------------------------------------------
+CNEOS     : 1.1 kt | peak alt 27.4 km | v = 17.4 km/s | SZA = 86.6 deg
+GLM       : none (outside GOES GLM field of view)
+Limb View : GOES-16 (68.5 deg viewing angle) C04 +0.85 (11 sigma) at 17:30 UTC (+3 min)
+            Still sunlit at 17:45 UTC (+18 min): 0.29 vs 0.00 over darkened ground
+            C06 (2.25 um) core at 17:30 UTC: 0.18 vs 0.03
+Files     : OR_ABI-L1b-RadF-M3C04_G16_s20183241715341_e20183241726108_c20183241726139.nc
+            OR_ABI-L1b-RadF-M3C04_G16_s20183241730341_e20183241741108_c20183241741141.nc
+            OR_ABI-L1b-RadF-M3C04_G16_s20183241745341_e20183241756108_c20183241756141.nc
+            OR_ABI-L1b-RadF-M3C06_G16_s20183241715341_e20183241726114_c20183241726149.nc
+            OR_ABI-L1b-RadF-M3C06_G16_s20183241730341_e20183241741114_c20183241741144.nc
